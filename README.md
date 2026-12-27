@@ -229,13 +229,11 @@ project contoh yang sudah live.
 - Use Case (G-Docs): `<isi link — sumber docs/USE_CASE.md>`
 - SRS: [`docs/SRS.md`](docs/SRS.md) (sumber untuk diunggah ke G-Docs: `<isi link>`)
 
-| Minggu | Progres |
+| Tanggal | Progres |
 |---|---|
-| 1 | Scaffold, konfigurasi, model & migrasi PostgreSQL |
-| 2 | Auth JWT + refresh ter-hash, middleware role, CRUD kategori/pelanggan/unit |
-| 3 | Transaksi & stok, pengembalian & denda, dashboard, laporan, struk PDF |
-| 4 | Upload Supabase Storage, Swagger/OpenAPI, seed, pengujian integrasi |
-| 5 | Dokumentasi ERD/Use Case, deployment Vercel + Supabase, verifikasi live |
+| 27 Desember 2026 | Scaffold, model & migrasi PostgreSQL, auth JWT + refresh ter-hash, middleware role, CRUDS seluruh entitas, transaksi & stok, pengembalian & denda, dashboard, laporan, struk PDF, upload Supabase Storage, Swagger/OpenAPI, seed, pengujian integrasi, deployment Vercel (live), rename repo, dan draf SRS |
+| 28 Desember 2026 | Rencana: naskah demo + Q&A wawancara (`docs/DEMO.md`) dan render diagram ERD/Use Case menjadi PNG |
+| 29 Desember 2026 | Rencana: pasang link G-Docs (ERD, Use Case, SRS), lengkapi data penulis, dan verifikasi akhir production |
 
 ## Keamanan
 
