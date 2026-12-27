@@ -1,5 +1,5 @@
 {
-  "name": "0209_api_pws",
+  "name": "0209_sewatenda_pws",
   "version": "1.0.0",
   "description": "REST API SewaTenda (Node.js/Express/PostgreSQL/Sequelize) - migrasi dari 0209_API_SewaTenda PHP",
   "main": "index.js",

@@ -1,4 +1,4 @@
-# 0209_API_PWS — API SewaTenda (Web Service)
+# 0209_SewaTenda_PWS — API SewaTenda (Web Service)
 
 **REST API backend aplikasi penyewaan perlengkapan pendakian SewaTenda**, dibangun dengan
 Node.js + Express + PostgreSQL + Sequelize sebagai project akhir Pengembangan Web Service.
@@ -30,7 +30,7 @@ Sorotan pemenuhan syarat final project (PPT Semester Review & Final Project):
 ## Struktur
 
 ```
-0209_API_PWS/
+0209_SewaTenda_PWS/
 ├── index.js                  # app Express, lazy DB init, ekspor untuk Vercel
 ├── config/                   # config.js (env per-lingkungan), db.js (authenticate)
 ├── models/                   # User, RefreshToken, Kategori, UnitAlat,
@@ -200,7 +200,7 @@ Vercel tidak tercakup suite ini — diverifikasi manual setelah kredensial terse
 Status live: **https://0209-api-pws.vercel.app** (project Vercel `0209-api-pws`,
 terhubung ke repo GitHub di bawah sehingga setiap push ke `main` ter-deploy otomatis).
 
-1. Push repository ini ke GitHub dengan nama **`0209_API_PWS`** (commit bertahap).
+1. Push repository ini ke GitHub dengan nama **`0209_SewaTenda_PWS`** (commit bertahap).
 2. Di Supabase: siapkan project, salin connection string ke `POSTGRES_URL` lokal,
    jalankan `npm run db:migrate`, `npm run db:seed`, dan `npm run storage:init`.
    Bucket `unit-alat` dibuat **public** oleh script; bila gagal, buat manual di
@@ -222,7 +222,7 @@ project contoh yang sudah live.
 
 ## Pengumpulan & progres
 
-- Repository GitHub: https://github.com/anzein-zayn/0209_API_PWS
+- Repository GitHub: https://github.com/anzein-zayn/0209_SewaTenda_PWS
 - URL Vercel: https://0209-api-pws.vercel.app
 - Swagger UI: https://0209-api-pws.vercel.app/api-docs
 - ERD (G-Docs): `<isi link — sumber docs/ERD.md>`

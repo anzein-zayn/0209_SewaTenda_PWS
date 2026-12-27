@@ -3,13 +3,13 @@
 
 | Keterangan | Isi |
 |---|---|
-| Nama proyek | 0209_API_PWS (REST API SewaTenda) |
+| Nama proyek | 0209_SewaTenda_PWS (REST API SewaTenda) |
 | Mata kuliah | Pengembangan Web Service 2026 |
 | Penulis | Andy Zaky Zein |
 | NIM | 20240140209 |
 | Kelas | C |
 | Program studi | Teknologi Informasi |
-| Repository | https://github.com/anzein-zayn/0209_API_PWS |
+| Repository | https://github.com/anzein-zayn/0209_SewaTenda_PWS |
 | URL production | https://0209-api-pws.vercel.app |
 | Dokumentasi API | https://0209-api-pws.vercel.app/api-docs |
 | Versi dokumen | 1.0 — 27 Desember 2026 (draf untuk diunggah ke G-Docs) |
@@ -294,7 +294,7 @@ Aturan bisnis turunan dari model:
 
 | Komponen | Cara |
 |---|---|
-| Repository | GitHub `anzein-zayn/0209_API_PWS`; push ke branch `main` memicu deploy otomatis |
+| Repository | GitHub `anzein-zayn/0209_SewaTenda_PWS`; push ke branch `main` memicu deploy otomatis |
 | Hosting API | Vercel, preset Express terdeteksi otomatis dari `package.json`; aplikasi mengekspor `app` dan tidak membuka port saat berjalan di Vercel |
 | Environment variables (Production) | `POSTGRES_URL`, `JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`, `JWT_ACCESS_EXPIRES`, `JWT_REFRESH_EXPIRES`, `TARIF_DENDA`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_BUCKET` |
 | Database | `npm run db:migrate` (sequelize-cli) lalu `npm run db:seed` (admin dari env + 5 kategori + 6 unit contoh) |
