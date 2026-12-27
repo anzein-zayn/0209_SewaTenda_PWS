@@ -232,8 +232,7 @@ project contoh yang sudah live.
 | Tanggal | Progres |
 |---|---|
 | 27 Desember 2026 | Scaffold, model & migrasi PostgreSQL, auth JWT + refresh ter-hash, middleware role, CRUDS seluruh entitas, transaksi & stok, pengembalian & denda, dashboard, laporan, struk PDF, upload Supabase Storage, Swagger/OpenAPI, seed, pengujian integrasi, deployment Vercel (live), rename repo, dan draf SRS |
-| 28 Desember 2026 | Rencana: naskah demo + Q&A wawancara (`docs/DEMO.md`) dan render diagram ERD/Use Case menjadi PNG |
-| 29 Desember 2026 | Rencana: pasang link G-Docs (ERD, Use Case, SRS), lengkapi data penulis, dan verifikasi akhir production |
+| 28 Desember 2026 | Rencana (terakhir sebelum presentasi): naskah demo + Q&A wawancara (`docs/DEMO.md`), render diagram ERD/Use Case menjadi PNG, pasang link G-Docs (ERD, Use Case, SRS), lengkapi data penulis, dan verifikasi akhir production |
 
 ## Keamanan
 
